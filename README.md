@@ -60,11 +60,7 @@
 
 ---
 
- 📊 GitHub Statistics
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khimspeed&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats" />
-</div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=khimspeed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -76,13 +72,8 @@
 
 ---
 
- 🏆 GitHub Achievements
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=khimspeed&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&row=1" alt="GitHub Trophies" />
-</div>
 
----
 
  📈 Activity Graph
 
