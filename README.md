@@ -120,3 +120,4 @@ If you like my work, consider giving it a ⭐!
 <div align="center">
   <i>⭐ From [khimspeed](https://github.com/khimspeed) with ❤️</i>
 </div>
+<a href="https://i.pinimg.com/originals/ca/26/2e/ca262e0354eea311c41134c3e4bc3bc2.gif"><img width="600" alt="Ảnh động cuối trang từ README ban đầu" src="https://i.pinimg.com/originals/ca/26/2e/ca262e0354eea311c41134c3e4bc3bc2.gif" /></a>
